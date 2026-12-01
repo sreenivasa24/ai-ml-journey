@@ -18,6 +18,8 @@
 **What confused me**
 - The git commands at first, and the output of `ssh-keygen`
 
+**Day 2**
+
 **My guess for venv**
 instead of dedicated environment on my hardware device it creates a virtual environment which can be run in open source notebooks or collabs like jupyter and google collab
 
@@ -41,3 +43,16 @@ source .venv/bin/activate - switching the project env back on
 
 My .venv and conda (base) are two separate things, and the VS Code kernel list showed many Pythons.
 
+**Day 3**
+**Branching**
+created a practice branch
+branches are used to create a alternative work environment or path to avoid changes in the main branch, we can merge them whenever we can when we want to. if the branch is not working or fails then we can just delete the branch without impacting the main branch
+
+**git commands learned**
+git switch -c practice-branch => -c is creating, switch to the created branch named "practice-branch"
+git push -u origin practice-branch => -u is uploading to github, link them
+git switch main => switching back to "main" branch
+git branch -d practice-branch => -d is deleting in local the branch "practice-branch"
+
+**kaggle**
+learnt basic python things from the kaggle site upto booleans and conditionals
