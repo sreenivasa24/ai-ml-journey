@@ -17,3 +17,27 @@
 
 **What confused me**
 - The git commands at first, and the output of `ssh-keygen`
+
+**My guess for venv**
+instead of dedicated environment on my hardware device it creates a virtual environment which can be run in open source notebooks or collabs like jupyter and google collab
+
+**what venv actually is**
+it is for isolation and avoiding clashes. it enables python and pip installs to be done inside this venv folder only and not on system-wide homebrew folders. it helps avoiding clashing libraries from other projects
+
+**python versioning problem initially**
+.venv would be Python 3.13.9. That was wrong. Your list shows that 3.13.9 belongs to base under /opt/miniconda3, which is conda's environment, not Homebrew's Python. Homebrew's python3 is still 3.14.0. So the 3.13.9 you saw earlier probably came from a terminal with conda's base active, while your .venv was built from Homebrew's 3.14.0.
+
+This doesn't cause a problem. NumPy, pandas, Matplotlib and JupyterLab all installed without errors on 3.14.0, which is the compatibility check I wanted. Nothing needs rebuilding. The update to a newer 3.14.x didn't take effect, but it's optional, so skip it for now.
+
+**jupyter notebook**
+created an ipynb notebook having some pandas code to check python working
+
+**One habit for later**: if your terminal prompt shows (base) before (.venv), conda is also active. Run conda deactivate first, then source .venv/bin/activate, to keep the two apart.
+
+to start or go into the environment through terminal the commands are
+cd ~/code/ai-ml-journey
+conda deactivate - to switch off conda's (base)
+source .venv/bin/activate - switching the project env back on
+
+My .venv and conda (base) are two separate things, and the VS Code kernel list showed many Pythons.
+
