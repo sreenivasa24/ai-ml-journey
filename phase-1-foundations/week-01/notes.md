@@ -56,3 +56,9 @@ git branch -d practice-branch => -d is deleting in local the branch "practice-br
 
 **kaggle**
 learnt basic python things from the kaggle site upto booleans and conditionals
+
+**day 5**
+windows check
+Local GPU: GTX 1050 Ti (Pascal, 4 GB) on a Windows 10 22H2 PC (Ryzen 3 2200G, 16 GB RAM), driver 560.94, CUDA 12.6 reported. Windows 11 not supported (CPU). ESU enrolled, runs to 12 Oct 2027. Needs PyTorch 2.14 with the CUDA 12.6 build, or a source build. Test at the start of Phase 3. Decide by Sep 2027 what happens when ESU ends.
+
+
