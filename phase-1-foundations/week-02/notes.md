@@ -1,8 +1,34 @@
 # Week 2 notes
+# day 1
 When i did the environment check after deactivating conda and running source .venv/bin/activate, it changed from conda to venv.
+
+no git command surprised me
+
+one change from tomorrow onwards is that i'll run which python everytime before setting up the environment
 
 Ran through the git status, git add, git commit and git push cycle for creating this file under the week-02 folder.
 git add, adds the files selected or mentioned to staging
 git commit, takes everything in staging to a permanent timestamped snapshot in our local repo
 git push, pushes the commits from the local device to the github repo
+
+# day 2
+did the matrix multiplication (transformation)
+A = [[1, 2], [0, 1]]
+v = [1, 1]
+my guess/calculations,
+A @ v = [3 1], correct
+v @ A = [3 1], wrong -> [1 3]
+A.T @ v = [1 3], correct
+
+i got the second one wrong because i didnt know the numpy promoting behaviour in this
+A dimensions is 2x2
+v's 1x2
+
+so the dimensions of v changes based on which side v is in @ with A
+if left = v @ A then v's dimensions are 1x2 so answer is [1 3]
+if right = A @ v then v's dimensions are 2x1 so answer is [3 1]
+
+the graph for the transformation is in matrix-vector-sketch.png
+i made a mistake in the graph also (which is not there in the picture), that i plotted everything correctly including the transformed bases but plotted the v as it is that is [1, 1] in the transformed bases itself. actually i have to plot the transferred v that is [3, 1] in the new bases.
+
 
