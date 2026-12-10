@@ -48,4 +48,11 @@ and rotation ([[0, -1], [1, 0]]), separately
 then plotted composition of rotation then shear, that is, s @ r
 and shear then rotation, that is, r @ s. both depicted in the png file named "composition-sketch"
 
+**day 4**
+completed kaggle lists and loops section alongwith the exercises. all the predicted and actual outputs were correct for those exercises. the code cells of the exercises are in "python-lists.ipynb" file.
+tripped on none of them, all correct
 
+my prediction for the following [2, 4, 6]
+[x * 2 for x in [1, 2, 3]]
+
+actual output : [2, 4, 6]
