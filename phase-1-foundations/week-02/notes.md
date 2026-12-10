@@ -17,7 +17,7 @@ A = [[1, 2], [0, 1]]
 v = [1, 1]
 my guess/calculations,
 A @ v = [3 1], correct
-v @ A = [3 1], wrong -> [1 3]
+v @ A = [3 1], wrong -> [1 3] (numpy output)
 A.T @ v = [1 3], correct
 
 i got the second one wrong because i didnt know the numpy promoting behaviour in this
@@ -30,5 +30,22 @@ if right = A @ v then v's dimensions are 2x1 so answer is [3 1]
 
 the graph for the transformation is in matrix-vector-sketch.png
 i made a mistake in the graph also (which is not there in the picture), that i plotted everything correctly including the transformed bases but plotted the v as it is that is [1, 1] in the transformed bases itself. actually i have to plot the transferred v that is [3, 1] in the new bases.
+
+#day 3
+matrix multiplication
+A = [[1, 2], [0, 1]]
+B = [[0, -1], [1, 0]] (90 degree rotation)
+A @ B = [[1, -2], [0, -1]], wrong -> [[2, -1], [1, 0]] (numpy output)
+B @ A = [[0, -3], [1, 0]], wrong -> [[0, -1], [1, 2]] (numpy output)
+
+i got the formula part wrong,
+formula => [[a, b], [c, d]] @ [[e, f], [g, h]]
+        => [[ae + bg, fa + hb], [ce + dg, fc + hd]]
+
+graphically plotted both shear ([[1, 1], [0, 1]])
+and rotation ([[0, -1], [1, 0]]), separately
+
+then plotted composition of rotation then shear, that is, s @ r
+and shear then rotation, that is, r @ s. both depicted in the png file named "composition-sketch"
 
 
