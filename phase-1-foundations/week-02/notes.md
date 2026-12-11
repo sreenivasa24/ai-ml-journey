@@ -56,3 +56,8 @@ my prediction for the following [2, 4, 6]
 [x * 2 for x in [1, 2, 3]]
 
 actual output : [2, 4, 6]
+
+**day 5**
+DataFrame
+A DataFrame is a labelled table; each column is a typed Series. A list of lists has positions only, while a DataFrame has names, types and built-in operations
+
