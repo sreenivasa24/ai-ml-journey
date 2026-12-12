@@ -70,5 +70,7 @@ some this data i got to know from the data dictionary in the kaggle titanic site
 then ran some more commands to know that cabin is the column which has the most amount of missing non-null values
 then got to know that pclass 3 has the least survived than pclass 2 then pclass 1
 then age is null to get to know the amount of null values in the column
-i got surprised by the commands for eda, the chain commands like df.groupby('Pclass')['Surprised'].mean() and the df['Age'].isna().sum()
+i got surprised by the commands for eda, the chain commands like df.groupby('Pclass')['Survived'].mean() and the df['Age'].isna().sum()
+read pandas lesson 2 and 4, performed exercises of lesson 2 as well.
+some commands with iloc and loc where getting confused for the syntax but now i got it after the practice
 
