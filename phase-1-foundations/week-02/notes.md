@@ -61,3 +61,14 @@ actual output : [2, 4, 6]
 DataFrame
 A DataFrame is a labelled table; each column is a typed Series. A list of lists has positions only, while a DataFrame has names, types and built-in operations
 
+**day 6**
+downloaded titanic.csv from kaggle
+ran eda commands on the csv to get general info of the data we are going to play with
+so got to know that there were 891 rows as the number of passengers were the same
+it has 12 columns
+some this data i got to know from the data dictionary in the kaggle titanic site
+then ran some more commands to know that cabin is the column which has the most amount of missing non-null values
+then got to know that pclass 3 has the least survived than pclass 2 then pclass 1
+then age is null to get to know the amount of null values in the column
+i got surprised by the commands for eda, the chain commands like df.groupby('Pclass')['Surprised'].mean() and the df['Age'].isna().sum()
+
