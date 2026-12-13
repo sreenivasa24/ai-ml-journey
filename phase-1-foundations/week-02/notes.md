@@ -71,6 +71,13 @@ then ran some more commands to know that cabin is the column which has the most 
 then got to know that pclass 3 has the least survived than pclass 2 then pclass 1
 then age is null to get to know the amount of null values in the column
 i got surprised by the commands for eda, the chain commands like df.groupby('Pclass')['Survived'].mean() and the df['Age'].isna().sum()
-read pandas lesson 2 and 4, performed exercises of lesson 2 as well.
+read pandas lesson 2, performed exercises of lesson 2 as well.
 some commands with iloc and loc where getting confused for the syntax but now i got it after the practice
 
+**day 7**
+read a batch article
+it has many insightful news
+1 PNAS paper tested a GPT-4 tutor for high school maths. Students who had unrestricted access scored about 17% lower on exams taken without the tutor, while a version with guardrails largely avoided that drop
+source: https://pnas.org/doi/10.1073/pnas.2422633122
+
+went to through kaggle pandas lesson 4 grouping and sorting, but the examples given in the kaggle website were difficult to understand so planning to understand the concepts from youtube. which will be pushed to week 3 as time ran out.
