@@ -224,3 +224,7 @@ __marimo__/
 
 .DS_Store
 phase-1-foundations/week-02/data/train.csv
+
+# Kaggle datasets (licence-restricted, not for redistribution)
+data/
+*.csv
