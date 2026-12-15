@@ -10,3 +10,22 @@ review.groupby('country').country.count()
 
 if aggregated result is a series then, sort_values() 'by' is not reqd
 if aggregated result is a dataframe then, sort_values() 'by' is reqd
+
+**day 2**
+summary functions and maps
+
+describe(): Summarizes distribution stats (count, mean, min/max, etc.).
+Series / Column: Stats for that single column.
+DataFrame: Stats for every numeric column at once.
+
+value_counts(): Counts how often each unique value appears (sorted highest to lowest).
+Series / Column: Frequency of each unique value in that column.
+DataFrame: Frequency of each unique combination of values across rows.
+
+map(): Transforms each individual element one by one (using a function or dictionary).
+Series / Column: Works element-by-element (df.col.map(func)).
+DataFrame: Not used on a whole DataFrame in standard workflows (applies element-wise in pandas 2.1+, replacing applymap()).
+
+apply(): Runs a custom function across elements, rows, or columns.
+Series / Column: Works element-by-element, just like map() (df.col.apply(func)).
+DataFrame: Runs across an entire row (axis='columns' / 1) or entire column (axis='index' / 0) at a time (df.apply(func, axis='columns')).
