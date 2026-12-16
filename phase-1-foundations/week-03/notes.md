@@ -29,3 +29,7 @@ DataFrame: Not used on a whole DataFrame in standard workflows (applies element-
 apply(): Runs a custom function across elements, rows, or columns.
 Series / Column: Works element-by-element, just like map() (df.col.apply(func)).
 DataFrame: Runs across an entire row (axis='columns' / 1) or entire column (axis='index' / 0) at a time (df.apply(func, axis='columns')).
+
+**day 3**
+kaggle pandas lesson 6, renaming and combining
+completed the exercises.
