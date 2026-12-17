@@ -1,4 +1,4 @@
-**day 1**
+## day 1
 groupby in pandas splits the DataFrame into internal groups based on your categories. You only get a Series (or a DataFrame) after you select a column and apply an aggregation function (max, min, mean, count, etc.).
 
 1 df.groupby('col') returns a grouped object, not a table. Nothing shows until you pick an aggregation, for example,
@@ -11,7 +11,7 @@ review.groupby('country').country.count()
 if aggregated result is a series then, sort_values() 'by' is not reqd
 if aggregated result is a dataframe then, sort_values() 'by' is reqd
 
-**day 2**
+## day 2
 summary functions and maps
 
 describe(): Summarizes distribution stats (count, mean, min/max, etc.).
@@ -30,7 +30,16 @@ apply(): Runs a custom function across elements, rows, or columns.
 Series / Column: Works element-by-element, just like map() (df.col.apply(func)).
 DataFrame: Runs across an entire row (axis='columns' / 1) or entire column (axis='index' / 0) at a time (df.apply(func, axis='columns')).
 
-**day 3**
+## day 3
 kaggle pandas lesson 6, renaming and combining
 completed the exercises.
 downloaded another dataset rudolph programs, ran eda on it
+
+## day 4
+kaggle lesson 5: datatypes and missing values is covered alongwith exercises
+in day4.ipynb
+applied the functions and methods from this lesson on rudolph program dataset
+chaining of functions and problems is still a weakspot have to work on that
+* **`dtypes`:** Checks the data type of each column in a DataFrame (or `.dtype` for a single Series) so you can spot mismatched types (like numbers stored as `object`/strings).
+* **`astype()` / `pd.to_numeric()`:** Converts a column's data type—use `.astype('float')` for clean, strict casting, or `pd.to_numeric(col, errors='coerce')` when messy strings need to safely turn into `NaN`.
+* **`isna()` / `fillna()`:** `isna()` (alias `isnull()`) flags missing values (`NaN`/`None`) as a boolean mask, while `fillna(value)` replaces those missing entries with a constant, summary stat, or adjacent value.
