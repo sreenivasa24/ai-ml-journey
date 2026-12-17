@@ -33,3 +33,4 @@ DataFrame: Runs across an entire row (axis='columns' / 1) or entire column (axis
 **day 3**
 kaggle pandas lesson 6, renaming and combining
 completed the exercises.
+downloaded another dataset rudolph programs, ran eda on it
