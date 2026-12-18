@@ -43,3 +43,11 @@ chaining of functions and problems is still a weakspot have to work on that
 * **`dtypes`:** Checks the data type of each column in a DataFrame (or `.dtype` for a single Series) so you can spot mismatched types (like numbers stored as `object`/strings).
 * **`astype()` / `pd.to_numeric()`:** Converts a column's data type—use `.astype('float')` for clean, strict casting, or `pd.to_numeric(col, errors='coerce')` when messy strings need to safely turn into `NaN`.
 * **`isna()` / `fillna()`:** `isna()` (alias `isnull()`) flags missing values (`NaN`/`None`) as a boolean mask, while `fillna(value)` replaces those missing entries with a constant, summary stat, or adjacent value.
+
+
+## day 5
+groupby after .str.strip(): the strip check returned 0, and the handle totals matched once the 31,213 missing rows were excluded.
+
+Bucketing with pd.cut: the right edge is included, so 99 falls in "under 100" and 199 in "100 to 199".
+
+A wrong prediction: the 120 for characters per instruction was a unit mix-up, since the ratio is about 14.
