@@ -9,7 +9,14 @@ Rule: the left join's row count is set by the left table. Check the matched coun
 Day 3-5 missed
 
 Day 6: Batch reading
-One line note - AI is advancing beyond generating content and solving coding problems; it is now helping uncover weaknesses in the mathematics that protects the world's digital infrastructure.
-source : https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=chatgpt.com, https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/?utm_source=chatgpt.com
-batch issue link : https://www.deeplearning.ai/the-batch/issue-383
-Batch issue: 18 Dec 2026.
+## Batch note: AI helping find weaknesses in cryptography
+Source: The Batch, issue 383 (dated 11 Dec 2026), https://www.deeplearning.ai/the-batch/issue-383
+Batch issue: 11 Dec 2026
+
+- OpenAI and Anthropic joint statement (5 Dec 2026): while testing unreleased models, their researchers found weaknesses in some cryptography that protects the internet. The weaknesses are in the underlying mathematics and have existed all along. They do not affect NIST's post-quantum standards and are not an immediate threat. Access to the findings is restricted.
+- NSA advisory (2 Dec 2026), as reported by The Batch: calls for faster migration to post-quantum cryptography.
+- My view (not from the sources): AI is starting to contribute to uncovering weaknesses in mathematics that secures digital systems.
+
+
+Rudolph n_instructions: sum 124434 reproduced (1000 rows, 0 duplicates, mean 124.434).
+Card value 138929 not reproduced. Cause not found. Source of card figure to check in Week 5.
