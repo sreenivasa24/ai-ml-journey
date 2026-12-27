@@ -20,3 +20,5 @@ Batch issue: 11 Dec 2026
 
 Rudolph n_instructions: sum 124434 reproduced (1000 rows, 0 duplicates, mean 124.434).
 Card value 138929 not reproduced. Cause not found. Source of card figure to check in Week 5.
+
+day 7: Clean run (27 Dec): all 7 key checks match: Rudolph sum 124434 (1000 rows), wine with handle 98758, top @vossroger 25514, matched 94800, Titanic 891 rows and 0 unmatched. Rudolph card value 138929 still open.
