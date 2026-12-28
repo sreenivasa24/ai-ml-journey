@@ -1,7 +1,8 @@
 # 01_Roadmap
 
 Started Thu 26 Nov 2026. Week 1 ran 26 Nov - 4 Dec. Week 2 ran 7-13 Dec. Week 3 ran 14-20 Dec. Week 4 ran 21-27 Dec. Buffer 2 runs 28 Dec - 3 Jan 2027 (not a numbered week). Week 5 starts Mon 4 Jan 2027.
-Buffer weeks: 6-8 planned. Used: 2 (Week 1 overrun, Buffer 2). Remaining: 4-6.
+Total buffer weeks planned: 6-8. Used: 2. Remaining: 4-6.
+
 "Planned start" ignores buffer. Update "Current start" whenever buffer is used.
 
 | Phase | Weeks | Planned start | Current start | Focus | Exit criteria | Change to instructions or knowledge base |
