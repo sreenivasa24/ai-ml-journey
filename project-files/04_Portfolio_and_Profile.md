@@ -9,6 +9,7 @@ Updated Sun 27 Dec 2026 (end of Week 4).
 - phase-1-foundations/week-02/: notes.md, matrix-vector.ipynb (NumPy checks and composition cells), matrix-vector-sketch.png, composition-sketch.png, python-lists.ipynb, pandas-intro.ipynb, titanic-csv.ipynb (outputs kept; the CSV is not committed)
 - phase-1-foundations/week-03/: pandas-groupby.ipynb (lessons 3 to 6, matrix check, wine and Rudolph analysis, digit test, Week 3 summary), notes.md (daily summaries and Batch note), day4.ipynb (extra Python exercises, Day 4; confirm its folder path before linking it)
 - phase-1-foundations/week-04/: pandas-merge-and-matrices.ipynb (inner and left merge predictions, taster lookup left merge, Batch note, Titanic class lookup merge, Titanic EDA, Rudolph consistency check), notes.md (daily summaries, 3-line summaries, Batch note)
+- phase-1-foundations/buffer-02/: notebooks and notes for 28 Dec - 3 Jan. Buffer 2 is not a numbered week, so week-05/ is kept for 4-10 Jan.
 - Pinned repos: not confirmed
 - Commit habit: small commits with descriptive subjects, correctly spelt from Week 3 Day 2 on. Week 1 and Week 2 messages stay as they are.
 - Latest commit: 15c3996 (Week 4 day 7: clean-run check, Titanic EDA note, close-out notes)
@@ -38,7 +39,7 @@ Updated Sun 27 Dec 2026 (end of Week 4).
 | 4 | Merge and join: inner and left merges with predictions; taster lookup on wine reviews; Titanic class lookup | Done (right and outer joins still open, Week 5) |
 | 4 | Batch reading: issue 383 (11 Dec 2026), verified note | Done |
 | 4 | Rudolph consistency check: sum 124,434 reproduced; card value 138,929 open | Partly done |
-| 4 | Matrix composition: 2x2 rotation and shear, checked in NumPy | Not started (moved to Week 5 buffer) |
+| 4 | Matrix composition: 2x2 rotation and shear, checked in NumPy | Not started (moved to Buffer 2) |
 | B2 | Matrix products 2x3 and 3x2 with predicted shapes; Kaggle Python lesson 6; right and outer joins on the wine lookup | Planned (buffer week) |
 | B2 | Confirm day4.ipynb folder path, pin ai-ml-journey, add a week index to the README | Planned |
 | B2 | Publish the Week 4 post (optional) | Planned |

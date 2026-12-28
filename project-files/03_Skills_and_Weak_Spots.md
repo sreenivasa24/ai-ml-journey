@@ -7,9 +7,9 @@ Updated Sun 27 Dec 2026 (end of Week 4).
 
 | Skill | Self-rating | Agreed rating | Evidence and notes |
 |---|---|---|---|
-| Python | 3 | 3 | Kaggle lessons 1 to 5 with exercises; list comprehensions, loops and ast.literal_eval used in analysis; day4.ipynb exercises. Lesson 6 still open (buffer week) |
+| Python | 3 | 3 | Kaggle lessons 1 to 5 with exercises; list comprehensions, loops and ast.literal_eval used in analysis; day4.ipynb exercises. (Buffer 2) |
 | Git/GitHub | 2 | 3 | Full add, commit, push cycle daily; commit subjects correct; stray Week 3 notebook diff restored with git checkout before committing |
-| Linear algebra | 3 | 2 | 2x3 A @ v = [7 16] correct by hand; dimension rule applied to v @ A and A.T @ v. 3x2 and 2x2 composition not practised yet (missed Days 3-4, moved to buffer week) |
+| Linear algebra | 3 | 2 | 2x3 A @ v = [7 16] correct by hand; dimension rule applied to v @ A and A.T @ v. 3x2 and 2x2 composition not practised yet (missed Days 3-4, moved to Buffer 2) |
 | NumPy | 3 | 3 | Predictions checked in notebooks; clean run reproduced all Week 3 and Week 4 key numbers (Rudolph sum 124,434, wine matched 94,800, Titanic 891 rows) |
 | pandas | 2 | 3 | Lessons 3 to 6 done. Inner and left merges predicted and checked on a toy example; left-join miss recorded. Taster lookup and Titanic class lookup merges reconciled. Right and outer joins not yet practised |
 | Reading AI news | 3 | 3 | Batch notes verified against source. Issue 383 checked on the page and dated 11 Dec 2026 (not 18 Dec as first written); claims narrowed to match the sources |
@@ -27,7 +27,7 @@ Updated Sun 27 Dec 2026 (end of Week 4).
 | 8 | Predicting from the wrong table: left join kept the right table's unmatched key (customer 4) | Ask: "Does this key come from the left table? For a left join, that's all that matters." | Closed for left join (Day 1). Confirm with right and outer joins |
 | 9 | Stale kernel state: a cell that was not rerun gave a wrong count (85,268 vs 94,800) | Restart the kernel and run from the top before trusting any count. Reconcile matched counts with the sum of the lookup counts | Closed. Caught on Day 2 |
 | 10 | Dataset column that is not in the CSV (n_instructions was created in a Week 3 cell, so the Day 6 check failed) | Record which cell creates each derived column. Run from the top after a restart | Closed for Rudolph (column created in a Week 3 cell). |
-| 11 | Missed three days in a row (23-25 Dec) | Never-miss-twice rule: after a missed day, a 30-minute minimum next day | New. Check on Fri 1 Jan.
+| 11 | Missed three days in a row (23-25 Dec) | Never-miss-twice rule: after a missed day, a 30-minute minimum next day | New. Check on Fri 1 Jan. |
 
 Open item: Rudolph card value 138,929, cause not found. 30 min time-box on Sat 2 Jan; if unresolved, mark parked.
 
@@ -53,4 +53,4 @@ Open item: Rudolph card value 138,929, cause not found. 30 min time-box on Sat 2
 - Count predictions made and missed each week and log them in 02.
 
 ## Carry into Buffer 2 (28 Dec - 3 Jan)
-2x3 A and 3x2 B products with predicted shapes, unit and reason; 2x2 rotation and shear composition checked in NumPy; Kaggle Python lesson 6; right and outer joins on the wine lookup with a prediction; the Batch reading with one verified note and issue date; Rudolph card value 138,929 (open, source to check when convenient). Kaggle Python lesson 7: record as done, skipped or dropped.
+2x3 A and 3x2 B products with predicted shapes, unit and reason; 2x2 rotation and shear composition checked in NumPy; Kaggle Python lesson 6; right and outer joins on the wine lookup with a prediction; the Batch reading with one verified note and issue date; (30 min time-box on Sat 2 Jan, then park). Kaggle Python lesson 7: record as done, skipped or dropped.
