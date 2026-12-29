@@ -25,4 +25,37 @@
 - Watch 3Blue1Brown Essence of Linear Algebra Ch. 4 and Ch. 8
 - Write "My gap" for anything I can't explain yet
 
-**Commit:** [hash after git push]
+**Commit:** [hash after git push] : da51874
+
+## Buffer 2, Tue 29 Dec 2026 (Phase 1, buffer week, not numbered)
+
+## Buffer 2, Tue 29 Dec 2026 (Phase 1, buffer week, not numbered)
+
+**Hours:** 2 of 2 planned
+
+**Done**
+- Sketched B's columns on the unit square: Be1 = (1, 0, 2), Be2 = (0, 1, 1) (3D output, labeled)
+- Watched 3Blue1Brown Ch. 4 (matrix multiplication as composition): A @ B means apply B first, then A. Prediction confirmed.
+- Watched Ch. 8 (nonsquare matrices): an m x n matrix takes n-dimensional input and gives m-dimensional output
+- Wrote the key takeaways from Ch. 4: rightmost matrix acts first; M·N ≠ N·M; matrix multiplication is associative
+- Worked out R and S composition: applying R then S = S @ R; applying S then R = R @ S
+- Predicted and checked R @ S and S @ R in NumPy (predictions written before running). Both matched.
+- Predicted M @ e1 and M @ e2 for M = [[1, 2], [3, 4]]: (1, 3) and (2, 4)
+
+**Predictions**
+- Made: 3 (include: R @ S and S @ R pair, M @ e1 and M @ e2 pair, B's column results)
+- Missed: 0
+- Units: shapes as (rows, columns); values as plain numbers
+
+**Reasons used**
+- e1 picks out column 1, e2 picks out column 2, so M @ e1 = column 1 and M @ e2 = column 2
+- For R and S, different inputs land in different places, so the two composed matrices differ
+
+**Carried over**
+- none
+
+**Next (Wed 30 Dec)**
+- 2x2 rotation and shear composition: predict, then check in NumPy
+- Ch. 4 composition on the R and S example (if not clear)
+
+**Commit:** 
