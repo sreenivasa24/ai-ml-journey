@@ -58,4 +58,40 @@
 - 2x2 rotation and shear composition: predict, then check in NumPy
 - Ch. 4 composition on the R and S example (if not clear)
 
+**Commit:** 6600f6b
+
+## Buffer 2, Wed 30 Dec 2026 (Phase 1, buffer week, not numbered)
+
+**Hours:** 2 of 2 planned
+
+**Done**
+- Predicted the 180° rotation composition R' @ S' and S' @ R' before running; NumPy showed both equal [[-1, 0], [-1, -1]]
+- Predicted R @ S (90° rotation, then shear) and S @ R with the wrong rotation matrix first, then corrected; checked in NumPy
+- Sketched the unit square under C = R @ S: Cî = (-1, -1), Cĵ = (0, -1)
+- Drew the combined grid and marked the corners in standard coordinates: (0,0), (-1,-1), (-1,-2), (0,-1)
+- Ch. 4 review: matches my sketch
+- Checked C = -S' with NumPy: [Equal: True]
+
+**Results**
+- det C = (-1)(-1) - 0·(-1) = 1: area preserved, orientation preserved
+- Not a rotation (columns (-1,-1) and (0,-1) are not perpendicular), not a reflection (det > 0), not a pure shear (no line of fixed points)
+- C = -S', so it is a vertical shear followed by a 180° rotation. -I commutes with every matrix, so order does not change the result
+
+**Predictions**
+- Made: 2
+- Missed: 2
+- Missed item: first R @ S prediction used the wrong rotation matrix (reflection [[-1, 0], [0, 1]] instead of the 90° R or 180° R'). Reason: did not check the matrix against the label before multiplying.
+- Units: shapes as (rows, columns); values as plain numbers
+
+**Reasons used**
+- Columns of a matrix are the images of the basis vectors
+- Order matters in general (M·N ≠ N·M), but -I commutes with every matrix, so the 180° pair is an exception
+
+**Carried over**
+- None
+
+**Next (Thu 31 Dec, Day 4)**
+- Kaggle Python lesson 6, "Strings and Dictionaries"
+- Record lesson 7, "Working with External Libraries", as done, skipped or dropped
+
 **Commit:** 
