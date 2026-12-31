@@ -94,4 +94,43 @@
 - Kaggle Python lesson 6, "Strings and Dictionaries"
 - Record lesson 7, "Working with External Libraries", as done, skipped or dropped
 
+**Commit:** fc6dabd
+
+## Buffer 2, Thu 31 Dec 2026 (Phase 1, buffer week, not numbered, Day 4)
+
+**Hours:** 2 of 2 planned
+
+**Done**
+- Kaggle Python lesson 6, "Strings and Dictionaries": completed and understood
+- Lesson 6 exercise worked in own notebook, not the Kaggle editor [confirm: done or partly done]
+- Lesson 7, "Working with External Libraries": read; exercises deferred. Exercise that stopped me: [exercise number and reason, e.g. "exercise 2, finding the right function in module docs"]. Revisit in a later buffer week or at Phase 2 start.
+
+**Batch**
+- Issue 384 (dated 18 Dec 2026) was read and noted on Sat 19 Dec 2026, before Buffer 2. Not repeated today.
+- Note: this read date is in Week 3's window, and the tracker's Batch line currently shows 383 as the last issue. Record 384 with its read date, and keep the order in the tracker's Batch log accurate.
+
+**Predictions**
+- Made: 5
+- Missed: 0
+- Units: type : int
+
+**Reasons used**
+- len function of string
+
+**Gaps**
+- Lesson 7 exercises not done (deferred, see above)
+
+**Carried over**
+- Lesson 7 exercises (deferred to a later buffer week or Phase 2 start)
+
+**Next (Fri 1 Jan, Day 5)**
+- Pandas right and outer joins on the wine lookup, with predictions first (pandas user guide, "Merge, join, concatenate and compare")
+- Check that Day 4's commit is pushed before starting
+
 **Commit:** 
+
+**Batch**
+- Week 2: issue 383 (11 Dec 2026), one topic, sources noted
+- Week 3: issue 384 (18 Dec 2026), full issue noted; read 19 Dec
+- Week 4: second topic from issue 383, since the 25 Dec issue was not released in Week 4
+- Buffer 2: no new issue read yet. Check The Batch for any issue dated after 18 Dec. If one is published, read it, confirm its date on the page, and write one verified note. If none is out, carry the Batch item to Week 5.
