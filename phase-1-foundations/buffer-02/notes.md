@@ -127,10 +127,62 @@
 - Pandas right and outer joins on the wine lookup, with predictions first (pandas user guide, "Merge, join, concatenate and compare")
 - Check that Day 4's commit is pushed before starting
 
-**Commit:** 
+**Commit:** 8baa659
 
 **Batch**
 - Week 2: issue 383 (11 Dec 2026), one topic, sources noted
 - Week 3: issue 384 (18 Dec 2026), full issue noted; read 19 Dec
 - Week 4: second topic from issue 383, since the 25 Dec issue was not released in Week 4
 - Buffer 2: no new issue read yet. Check The Batch for any issue dated after 18 Dec. If one is published, read it, confirm its date on the page, and write one verified note. If none is out, carry the Batch item to Week 5.
+
+## Buffer 2, Fri 1 Jan 2027 (Phase 1, buffer week, not numbered, Day 5)
+
+**Hours:** 2 of 2 planned
+
+**Done**
+- Step 1: right and outer joins on a toy example (left and right tables with keys K0 to K4)
+- Step 2: rebuilt the taster lookup from the wine data, using the 15 most active handles (`value_counts().head(15)`). This is a new lookup, not the Week 4 one.
+- Step 3: right join and outer join on the wine data
+- Step 4: restarted kernel, ran from the top, reconciled counts
+
+**Right and outer join rules (corrected today)**
+- Right join keeps every key from the right table. Unmatched right keys get NaN in the left columns.
+- Outer join keeps the union of keys from both tables. Each matching pair gives one row; unmatched keys from either side get NaN in the other side's columns.
+- A key that is repeated in both tables gives one row per matching pair. Duplicates appear only when keys repeat.
+
+**Results**
+- Toy right join: 3 rows (K1, K2, K4); K4 has A = NaN
+- Toy outer join: 5 rows (K0, K1, K2, K3, K4); K0 and K3 have C = NaN, K4 has A = NaN
+- Wine data: 129,971 reviews, 98,758 with a handle, 31,213 without
+- Rebuilt lookup: 15 handles, covering all handles in the data
+- Right join on wine data: 98,758 rows (matches the handled reviews, no NaN handles)
+- Outer join on wine data: 129,971 rows, equal to the full dataset, no duplicates or drops (`len(wine_outer) == len(wines)` printed True)
+
+**Predictions**
+- Step 1: made 2, missed 2. Misses: right-join row count and contents (predicted 4, real 3, and I had treated it as an inner join); outer-join row count and contents (predicted 7, real 5, with rows not merged on key).
+- Step 2: made 1, missed 0
+- Step 3: made 1, missed 0
+- Step 4: made 3, missed 0
+- Friday total: made 7, missed 2
+- Units: rows for counts; NaN for missing values
+
+**Reasons used**
+- A right join keeps every key from the right table; a left join keeps every key from the left
+- An outer join keeps the union of keys
+- Reviews with no handle (31,213) stay in the outer join with NaN lookup columns, because they have nothing to match
+
+**Gaps**
+- Week 4 lookup gave 94,800 matched reviews; the rebuilt lookup gives 98,758. Difference: 3,958 reviews. Cause not yet found. Open item, carried to Sunday's reconciliation.
+- Check against the Week 4 lookup: list its handles and compare with the 15 handles in the data. A missing handle would account for the difference.
+
+**Carried over**
+- Discrepancy cause (3,958 reviews), to Sunday's reconciliation or Saturday
+- Lesson 7 exercises (deferred, from Thursday)
+- Buffer 2 Batch reading: only if a new issue dated after 18 Dec is published; otherwise carry to Week 5
+
+**Next (Sat 2 Jan, Day 6)**
+- 1 hr: Batch, new issue only if available
+- 1.5 hr: finish carried items (discrepancy, lesson 7 if time)
+- 30 min: Rudolph card value 138,929, time-boxed; if cause not found, mark parked
+
+**Commit:** 
